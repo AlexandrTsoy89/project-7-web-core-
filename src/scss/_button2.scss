@@ -1,0 +1,26 @@
+.button {
+  display: flex;
+
+  button {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding-left: 15px;
+    height: 30px;
+    border: none;
+  }
+
+  .border {
+    height: 30px;
+    width: 4px;
+    background-color: #41f6d7;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    display: none;
+  }
+
+  &:hover .border {
+    display: block;
+  }
+}

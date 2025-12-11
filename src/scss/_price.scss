@@ -1,0 +1,43 @@
+.price {
+ @media only screen and (min-width: 320px) { 
+
+        background-color: #e7e7e7;
+        padding: 5px;
+
+        &_m {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+           
+        }
+
+
+        &__title {
+    
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 20px;
+            font-family: 'TTLakes-Medium';
+        }
+
+        &_m-card {
+            width: 300px !important;
+            height: 220px ;
+            background: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            
+            
+        }
+
+    }
+
+@media only screen and (min-width: 768px) { 
+
+    display: none;
+
+}
+
+}

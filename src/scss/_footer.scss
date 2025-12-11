@@ -1,0 +1,11 @@
+.footer {
+  &__icons {
+    display: flex;
+  }
+
+  &__icon {
+    &:not(:first-child) {
+      margin-left: 15px;
+    }
+  }
+}

@@ -1,0 +1,59 @@
+.footer {
+  background-color: #f8f8f8;
+  padding: 20px 10px;
+  font-family: 'TT Lakes', sans-serif;
+  color: #999;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  &__left p {
+    font-size: 14px;
+    margin: 2px 0;
+  }
+
+  &__center {
+    text-align: center;
+
+    .footer__link {
+      color: #999;
+      text-decoration: none;
+      font-size: 14px;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__right {
+    text-align: right;
+
+    p {
+      font-size: 14px;
+      line-height: 1.4;
+      margin: 0;
+    }
+  }
+
+  @media (max-width: 767px) {
+    &__container {
+      flex-direction: column;
+      text-align: center;
+      align-items: center;
+    }
+
+    &__left,
+    &__center,
+    &__right {
+      text-align: center;
+    }
+  }
+}

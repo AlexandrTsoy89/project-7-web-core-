@@ -1,0 +1,21 @@
+.header {
+  &__icons {
+    display: flex;
+    margin: 5px;
+    justify-content: space-between;
+  }
+
+  &__icon {
+    margin-left: 10px;
+  }
+
+  &__icons1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  &__icons2 {
+    align-items: end;
+  }
+}

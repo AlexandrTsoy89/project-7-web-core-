@@ -1,0 +1,38 @@
+$main-color: #F8F8F8;
+$main-hover: #fff;
+$main-text: #1b1c21;
+$button-text: #7e7382;
+
+@use 'fonts';
+@use 'reset';
+@use 'service';
+@use 'menu-service';
+@use 'main';
+@use 'button';
+@use 'expand';
+@use 'container';
+@use 'header';
+@use 'sidebar';
+@use 'nav';
+@use 'button2';
+@use 'footer';
+@use 'typography';
+@use 'swiper';
+@use 'toggle-btn';
+@use 'swiper2';
+@use 'toggle-btn2';
+@use 'price';
+@use 'price_d';
+@use 'footer2';
+
+.main_block {
+  display: flex;
+}
+
+
+@media only screen and (min-width: 768px) {
+  .content {
+    display: none;
+  }
+
+}  

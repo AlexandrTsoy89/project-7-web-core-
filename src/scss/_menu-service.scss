@@ -1,0 +1,11 @@
+.menu-service {
+  display: flex;
+  overflow: auto;
+  margin-left: 40px;
+
+  &__element {
+    width: 246px;
+    height: 40px;
+    margin: 0 15px 15px 0;
+  }
+}

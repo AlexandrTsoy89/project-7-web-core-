@@ -1,0 +1,13 @@
+.sidebar {
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 200px;
+    margin: 30px 0 200px;
+  }
+
+  &__footer {
+    padding-left: 15px;
+  }
+}

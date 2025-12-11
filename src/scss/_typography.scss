@@ -1,0 +1,17 @@
+p {
+  margin: 15px 0;
+}
+
+h1 {
+  margin-bottom: 50px;
+  font-family: TTLakes-Bold;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+
+  &:visited {
+    color: #bd1275;
+  }
+}
